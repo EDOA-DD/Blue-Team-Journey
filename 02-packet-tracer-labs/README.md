@@ -10,6 +10,10 @@ Networking labs built with Cisco Packet Tracer.
 
 - [Troubleshooting Static Routes](03-troubleshooting-static-routes-lab/): find and fix static route errors.
 
+- [VLSM + Static Routes](04-vlsm-static-routes-lab/): subnet 192.168.5.0/24 with VLSM for 4 LANs and a point-to-point link, and configure static routing between R1 and R2.
+
+- [VLANs (Part 1)](05-vlans-part1-lab/): configure three VLANs on SW1 and use dedicated router interfaces on R1 for inter-VLAN routing.
+
 ## What I practice
 
 - Configuring switches and routers
