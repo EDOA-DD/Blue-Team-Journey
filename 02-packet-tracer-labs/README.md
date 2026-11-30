@@ -6,6 +6,7 @@ Networking labs built with Cisco Packet Tracer.
 
 - [VLSM + VLANs + Router-on-a-Stick](01-vlsm-vlan-lab/): split
   192.168.10.0/24 with VLSM and enable inter-VLAN routing.
+
 - [Static Routes (3 routers)](02-static-routes-lab/) static routes between 3 routers.
 
 - [Troubleshooting Static Routes](03-troubleshooting-static-routes-lab/): find and fix static route errors.
@@ -14,10 +15,12 @@ Networking labs built with Cisco Packet Tracer.
 
 - [VLANs (Part 1)](05-vlans-part1-lab/): configure three VLANs on SW1 and use dedicated router interfaces on R1 for inter-VLAN routing.
 
+- [VLANs (Part 2)](06-vlans-part2-lab/): configure 802.1q trunking with a custom native VLAN filtering, and Router-on-a-Stick inter-VLAN routing.
 ## What I practice
 
 - Configuring switches and routers
 - IP addressing and subnetting
-- VLANs and basic troubleshooting
-- VLSM
-- Static routes and basic troubleshooting
+- Configuring VLANs and basic troubleshooting
+- VLSM subnetting
+- Configuring Static routes and basic troubleshooting
+- Configuring 802.1Q trunking VLANs, and Router-on-a-Stick
