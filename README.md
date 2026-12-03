@@ -1,39 +1,25 @@
 # Blue Team Journey
 
-This repository documents my journey from networking fundamentals to Blue Team and SOC analysis.
-
-## About Me
-
-I am a cybersecurity learner from Cameroon.  
-I am studying networking, Linux, Windows, and defensive security.  
-My goal is to become a SOC Analyst, the person who monitors and investigates security alerts in a company.
-
-## Current Focus
-
-- Cisco CCNA with Jeremy’s IT Lab
-- Cisco Packet Tracer labs
-- TryHackMe
-- Technical English
-- Linux and Bash
-- Blue Team fundamentals
+Hands-on Cisco CCNA networking labs, protocol analysis, and technical English documentation.
 
 ## Repository Structure
 
-- `01-ccna/` — CCNA notes and labs
-- `02-packet-tracer-labs/` — networking labs
-- `03-tryhackme/` — TryHackMe write-ups
-- `04-linux/` — Linux notes and scripts
-- `05-english/` — technical English practice
+| Directory | Focus Area | Status |
+| :--- | :--- | :--- |
+| [`01-ccna/`](01-ccna/) | CCNA theoretical notes, subnetting formulas, and protocol breakdowns | Active |
+| [`02-packet-tracer-labs/`](02-packet-tracer-labs/) | Configured Cisco Packet Tracer topologies, IP addressing tables, and CLI verification outputs | Active (7 Labs Completed) |
+| [`03-english/`](03-english/) | Technical networking vocabulary, CLI documentation syntax, and study notes | Active |
 
-## Progress
+## Completed Packet Tracer Labs
 
-| Area | Status | Notes |
-|------|--------|-------|
-| CCNA | Reviewing | Days 1-21, quiz revision |
-| Packet Tracer | In progress | VLSM lab done, see 02-packet-tracer-labs/ |
-| TryHackMe | Starting | First room tonight |
-| Linux | Starting | Folder ready, to begin |
-| English | Daily practice | See 05-english/ |
+1. **[VLSM Subnetting & Addressing](02-packet-tracer-labs/01-vlsm-subnetting-lab/)** — Subnet design, IP allocation, and basic host connectivity.
+2. **[Troubleshooting Static Routes](02-packet-tracer-labs/03-troubleshooting-static-routes/)** — Routing table analysis (`show ip route`) and static route repair.
+3. **[VLSM & Static Routes](02-packet-tracer-labs/04-vlsm-static-routes-lab/)** — End-to-end static routing across multiple subnets.
+4. **[VLANs Part 1](02-packet-tracer-labs/05-vlans-part1-lab/)** — Access port assignment and dedicated router physical links.
+5. **[VLANs Part 2](02-packet-tracer-labs/06-vlans-part2-lab/)** — 802.1Q trunking, custom native VLAN, and Router-on-a-Stick inter-VLAN routing.
+6. **[Multilayer Switch (Layer 3)](02-packet-tracer-labs/07-layer3-switch-lab/)** — Inter-VLAN routing via Switch Virtual Interfaces (SVIs), routed `/30` uplink, and default routing.
 
-## GOAL
-Build strong networking and defensive security skills.
+## Tools & Environment
+- **Network Simulation:** Cisco Packet Tracer
+- **Version Control:** Git & GitHub
+- **Target Certification:** Cisco Certified Network Associate (CCNA 200-301)
