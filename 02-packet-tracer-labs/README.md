@@ -18,6 +18,9 @@ Networking labs built with Cisco Packet Tracer.
 - [VLANs (Part 2)](06-vlans-part2-lab/): configure 802.1q trunking with a custom native VLAN filtering, and Router-on-a-Stick inter-VLAN routing.
 
 - [Multilayer Switch (Layer 3)](07-layer3-switch-lab/): replace Router-on-a-Stick with SVIs on a Layer 3 switch (SW2), configure a routed link to R1, and verify inter-VLAN and Internet connectivity.
+
+- [Spanning Tree Protocol (PVST+)](02-packet-tracer-labs/08-stp-lab/): Per-VLAN Root Bridge election, path cost & port priority tuning, PortFast, and BPDU Guard.
+
 ## What I practice
 
 - Configuring switches and routers
