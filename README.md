@@ -27,6 +27,9 @@ Hands-on Cisco CCNA networking labs, protocol analysis, and technical English do
 7. **[Multilayer Switch (Layer 3)](02-packet-tracer-labs/07-layer3-switch-lab/)** — Inter-VLAN routing via Switch Virtual Interfaces (SVIs), routed `/30` uplink, and default routing.
 
 8. **[Spanning Tree Protocol (PVST+)](02-packet-tracer-labs/08-stp-lab/)** — Per-VLAN Root Bridge election, path cost & port priority tuning, PortFast, and BPDU Guard.
+
+9. **[Rapid Spanning Tree Protocol (RSTP)](02-packet-tracer-labs/09-rapid-stp-lab/)** — Root Bridge election, RSTP port roles, hub/shared segment behavior, and `point-to-point` vs `shared` link types.
+
 ## Tools & Environment
 - **Network Simulation:** Cisco Packet Tracer
 - **Version Control:** Git & GitHub

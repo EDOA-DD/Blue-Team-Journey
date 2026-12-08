@@ -21,6 +21,8 @@ Networking labs built with Cisco Packet Tracer.
 
 - [Spanning Tree Protocol (PVST+)](02-packet-tracer-labs/08-stp-lab/): Per-VLAN Root Bridge election, path cost & port priority tuning, PortFast, and BPDU Guard.
 
+- [Rapid Spanning Tree Protocol (RSTP)](02-packet-tracer-labs/09-rapid-stp-lab/) — Root Bridge election, RSTP port roles, hub/shared segment behavior, and `point-to-point` vs `shared` link types.
+
 ## What I practice
 
 - Configuring switches and routers
