@@ -30,6 +30,8 @@ Hands-on Cisco CCNA networking labs, protocol analysis, and technical English do
 
 9. **[Rapid Spanning Tree Protocol (RSTP)](02-packet-tracer-labs/09-rapid-stp-lab/)** — Root Bridge election, RSTP port roles, hub/shared segment behavior, and `point-to-point` vs `shared` link types.
 
+10. **[EtherChannel (LACP, PAgP & Layer 3 Static)](02-packet-tracer-labs/10-etherchannel-lab/)** — LACP and PAgP Layer 2 trunks, Layer 3 static port-channel, inter-subnet routing, and `src-dst-ip` load balancing.
+
 ## Tools & Environment
 - **Network Simulation:** Cisco Packet Tracer
 - **Version Control:** Git & GitHub

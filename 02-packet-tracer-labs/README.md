@@ -1,33 +1,25 @@
-# Packet Tracer Labs
+# Cisco Packet Tracer Labs
 
-Networking labs built with Cisco Packet Tracer.
+Hands-on network engineering and Layer 2/Layer 3 security labs built and verified in **Cisco Packet Tracer**. Each lab directory contains the `.pkt` topology file, CLI verification screenshots, and technical documentation covering design decisions, protocols, and troubleshooting outcomes.
 
-## Labs
+## Lab Index
 
-- [VLSM + VLANs + Router-on-a-Stick](01-vlsm-vlan-lab/): split
-  192.168.10.0/24 with VLSM and enable inter-VLAN routing.
+| # | Lab Directory | Core Topics & Protocols | Status |
+| :--- | :--- | :--- | :--- |
+| 01 | **[VLSM & VLAN Design](01-vlsm-vlan-design/)** | Variable Length Subnet Masking (VLSM), subnet allocation, VLAN segmentation | Completed |
+| 02 | **[Static Routes](02-static-routes/)** | IPv4 static routing, next-hop & exit-interface configuration, end-to-end reachability | Completed |
+| 03 | **[Troubleshooting Static Routes](03-troubleshooting-static-routes/)** | Routing table analysis, missing/misconfigured static routes, asymmetric routing fixes | Completed |
+| 04 | **[VLSM & Static Routes](04-vlsm-static-routes/)** | Combined VLSM addressing architecture and multi-router static routing | Completed |
+| 05 | **[VLANs Part 1 (Access Ports & Dedicated Router Links)](05-vlans-part1-lab/)** | Access port assignment, VLAN isolation, inter-VLAN routing via dedicated physical router interfaces | Completed |
+| 06 | **[VLANs Part 2 (802.1Q Trunking & Router-on-a-Stick)](06-vlans-part2-trunking-roas/)** | IEEE 802.1Q trunking, custom native VLAN (`VLAN 1001`), Router-on-a-Stick (ROAS) subinterfaces | Completed |
+| 07 | **[Multilayer Switch (Layer 3 Routing via SVIs)](07-layer3-switch-lab/)** | Switch Virtual Interfaces (SVIs), `ip routing`, routed `/30` uplinks (`no switchport`) | Completed |
+| 08 | **[Spanning Tree Protocol (PVST+ Tuning, PortFast & BPDU Guard)](08-stp-lab/)** | Per-VLAN STP Root Bridge tuning, path cost manipulation, PortFast, BPDU Guard (`err-disabled` protection) | Completed |
+| 09 | **[Rapid Spanning Tree Protocol (RSTP)](09-rapid-stp-lab/)** | IEEE 802.1w Root Bridge election, RSTP port roles (`Root`, `Designated`, `Alternate`), hub/shared segments, `point-to-point` vs. `shared` link types | Completed |
+| 10 | **[EtherChannel (LACP, PAgP & Layer 3 Static)](10-etherchannel-lab/)** | Layer 2 LACP & PAgP trunk aggregation, Layer 3 static `Port-channel`, inter-subnet routing, `src-dst-ip` load balancing | Completed |
 
-- [Static Routes (3 routers)](02-static-routes-lab/) static routes between 3 routers.
+## Standard Lab Structure
 
-- [Troubleshooting Static Routes](03-troubleshooting-static-routes-lab/): find and fix static route errors.
-
-- [VLSM + Static Routes](04-vlsm-static-routes-lab/): subnet 192.168.5.0/24 with VLSM for 4 LANs and a point-to-point link, and configure static routing between R1 and R2.
-
-- [VLANs (Part 1)](05-vlans-part1-lab/): configure three VLANs on SW1 and use dedicated router interfaces on R1 for inter-VLAN routing.
-
-- [VLANs (Part 2)](06-vlans-part2-lab/): configure 802.1q trunking with a custom native VLAN filtering, and Router-on-a-Stick inter-VLAN routing.
-
-- [Multilayer Switch (Layer 3)](07-layer3-switch-lab/): replace Router-on-a-Stick with SVIs on a Layer 3 switch (SW2), configure a routed link to R1, and verify inter-VLAN and Internet connectivity.
-
-- [Spanning Tree Protocol (PVST+)](02-packet-tracer-labs/08-stp-lab/): Per-VLAN Root Bridge election, path cost & port priority tuning, PortFast, and BPDU Guard.
-
-- [Rapid Spanning Tree Protocol (RSTP)](02-packet-tracer-labs/09-rapid-stp-lab/) — Root Bridge election, RSTP port roles, hub/shared segment behavior, and `point-to-point` vs `shared` link types.
-
-## What I practice
-
-- Configuring switches and routers
-- IP addressing and subnetting
-- Configuring VLANs and basic troubleshooting
-- VLSM subnetting
-- Configuring Static routes and basic troubleshooting
-- Configuring 802.1Q trunking VLANs, and Router-on-a-Stick
+Each lab folder follows a consistent layout for reproducibility:
+- `*.pkt` — Complete Cisco Packet Tracer simulation file
+- `README.md` — Objective, topology diagram, addressing/protocol summary, verification outputs, and technical takeaways
+- `screenshots/` — CLI and topology verification captures (`topology.png` and command outputs)
